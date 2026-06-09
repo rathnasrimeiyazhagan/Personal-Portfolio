@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rathna sri – Frontend Developer</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter','Segoe UI',sans-serif;
+    background:#f6f5fb;
+    color:#2f2f38;
+    line-height:1.7;
+}
+
+/* ---------- NAVBAR ---------- */
+
+nav{
+    position:fixed;
+    width:100%;
+    background:rgba(246,245,251,0.9);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid #e5e3f2;
+    z-index:1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 1.2rem 2rem;
+    display: flex;
+    justify-content: center; /* center the whole nav */
+    align-items: center;
+    gap: 4rem; /* spacing between logo and menu items */
+}
+
+
+.nav-logo{
+    font-size:1.6rem;
+    font-weight:700;
+    color:#6b63ff;
+    text-decoration:none;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 2rem; /* spacing between links */
+}
+
+.nav-menu a{
+    text-decoration:none;
+    color:#44445a;
+    font-weight:500;
+}
+
+.nav-menu a:hover{
+    color:#6b63ff;
+}
+
+.menu-toggle{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    cursor:pointer;
+}
+
+.menu-toggle span{
+    width:25px;
+    height:3px;
+    background:#44445a;
+    border-radius:3px;
+}
+
+/* ---------- SECTIONS ---------- */
+
+section{
+    padding:6rem 0;
+    text-align:center;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:0 2rem;
+}
+
+h1,h2,h3{
+    color:#2a2a35;
+}
+
+p{
+    color:#5a5a6f;
+    font-size:1.05rem;
+}
+
+/* ---------- HOME ---------- */
+
+#home{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#f6f5fb,#edeafb);
+}
+
+.hero-subtitle{
+    color:#6b63ff;
+    font-size:1.4rem;
+    margin:1rem 0;
+}
+
+.hero-description{
+    max-width:600px;
+    margin:0 auto 2rem;
+}
+
+/* ---------- BUTTONS ---------- */
+
+.btn{
+    padding:0.9rem 2rem;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+    margin:0.4rem;
+    display:inline-block;
+    transition:0.3s ease;
+}
+
+.btn-primary{
+    border:2px solid #6b63ff;
+    color:#6b63ff;
+    
+}
+
+.btn-primary:hover{
+    background:#5a52e8;
+    color:#ffffff;
+}
+
+.btn-secondary{
+    border:2px solid #6b63ff;
+    color:#6b63ff;
+}
+
+.btn-secondary:hover{
+    background:#6b63ff;
+    color:#ffffff;
+}
+
+/* ---------- ABOUT ---------- */
+
+#about{
+    background:#ffffff;
+    
+}
+
+.about-content{
+    max-width:850px;
+    margin:auto;
+    text-align:left;
+    margin-top: 73px;
+}
+
+/* ---------- SKILLS ---------- */
+
+#skills{
+    background:#f6f5fb;
+}
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:2rem;
+    margin-top:3rem;
+}
+
+.skill-card{
+    background:#ffffff;
+    padding:2rem;
+    border-radius:14px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* ---------- PROJECTS ---------- */
+
+#projects{
+    background:#ffffff;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:2rem;
+    margin-top:3rem;
+}
+
+.project-card{
+    background:#f6f5fb;
+    padding:1.6rem;
+    border-radius:14px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+    text-align:left;
+}
+
+/* ---------- CONTACT ---------- */
+
+#contact{
+    background:#f6f5fb;
+}
+
+.contact-info{
+    max-width:600px;
+    margin:2rem auto 0;
+    text-align:left;
+}
+
+.contact-info a{
+    color:#6b63ff;
+    text-decoration:none;
+}
+
+/* ---------- FOOTER ---------- */
+
+footer{
+    background:#ffffff;
+    padding:2rem;
+    color:#8888a5;
+    text-align:center;
+}
+
+/* ---------- MOBILE ---------- */
+
+@media(max-width:768px){
+    .menu-toggle{display:flex;}
+
+    .nav-menu{
+        display:none;
+        flex-direction:column;
+        background:#ffffff;
+        position:absolute;
+        top:100%;
+        left:0;
+        right:0;
+        padding:1.5rem 0;
+    }
+
+    .nav-menu.active{
+        display:flex;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="nav-container">
+    
+
+    
+
+    <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</div>
+</nav>
+
+<section id="home">
+<div class="container">
+    <h1>Hi, I’m Rathna sri Meiyazhagan</h1>
+    <p class="hero-subtitle">Aspiring Web Developer !</p>
+    <p class="hero-description">
+        I enjoy building clean, responsive websites using HTML, CSS and JavaScript, and I'm actively learning full-stack development through hands-on-projects.
+    </p>
+    <a href="#projects" class="btn btn-primary">View Projects</a>
+    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+</div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <ul>
+                <li>I'm an aspiring software developer with a strong interest in web development and programming.</li>
+                <li>I have experience working with HTML, CSS, JavaScript, React, Core Java, Python, C, and SQL.</li>
+                <li>I enjoy building responsive web applications, solving programming challenges, and continuously learning new technologies.</li>
+                <li>Through academic and personal projects, I am strengthening my technical and problem-solving skills.</li>
+                <li>I'm currently seeking opportunities to gain practical experience, contribute to meaningful projects, and grow as a developer.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+<div class="container">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>Technical skills</h3>
+            <p>HTML, CSS, JavaScript, React, Core Java, C, Python, SQL</p>
+        </div>
+        <div class="skill-card">
+            <h3>Tools</h3>
+            <p></p>Visual Studio Code, Canva, Microsoft Excel, Microsoft PowerPoint, GitHub
+        </div>
+        <div class="skill-card">
+            <h3>Learning</h3>
+            <p>DSA, DBMS</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+<div class="container">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+        <div class="project-card">
+            <h3>Student Management System</h3>
+            <p>A desktop application that manages student records such as name, roll number, department, attendance, and marks. Users can add, update, delete, and search student details.</p>
+        </div>
+        <div class="project-card">
+            <h3>To-Do List App</h3>
+            <p>A simple JavaScript-based to-do list app that helps users organize daily tasks efficiently.</p>
+        </div>
+        <div class="project-card">
+            <h3>Personal Expense Tracker</h3>
+            <p>A web application that helps users track their daily expenses and income. Users can add transactions, categorize them, view their balance, and monitor spending habits.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+<div class="container">
+    <h2>Contact</h2>
+    <p>You can reach me here.</p>
+    <div class="contact-info">
+        <p><strong>Name:</strong> Rathna sri Meiyazhagan</p>
+        <p><strong>Email:</strong> <a href="mailto:yourmail@gmail.com">rathnasrimeiyazahagan@gmail.com</a></p>
+         <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/rathna-sri-meiyazhagan-2737b8290" target="_blank">rathna-sri-meiyazhagan</a></p>
+         <p><strong>GitHub:</strong> <a href="https://github.com/rathnasrimeiyazhagan">Rathnasri Meiyazhagan</a></p>
+    </div>
+</div>
+</section>
+
+
+
+<script>
+const menuToggle=document.getElementById("menuToggle");
+const navMenu=document.getElementById("navMenu");
+
+menuToggle.addEventListener("click",()=>{
+    navMenu.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>
